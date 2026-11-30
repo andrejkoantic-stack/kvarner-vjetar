@@ -1,6 +1,6 @@
 {
-  "azurirano": "30.11.2026. 03:12",
-  "start_modela": "29.11.2026. 19:00",
+  "azurirano": "30.11.2026. 04:54",
+  "start_modela": "30.11.2026. 01:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
@@ -12,11 +12,11 @@
       "datum": "30.11.2026.",
       "povoljno": false,
       "status_tekst": "Jaka bura",
-      "vjetar_posto": 44.4,
-      "smjer_posto": 87.5,
-      "vjetar_siroko": 73.4,
-      "smjer_siroko": 92.3,
-      "jaka_bura_posto": 58.4,
+      "vjetar_posto": 47.2,
+      "smjer_posto": 83.3,
+      "vjetar_siroko": 74.2,
+      "smjer_siroko": 90.8,
+      "jaka_bura_posto": 61.9,
       "slika": "",
       "slika_siroko": "dan1_siroko.png"
     },
@@ -25,11 +25,11 @@
       "datum": "01.12.2026.",
       "povoljno": false,
       "status_tekst": "Jaka bura",
-      "vjetar_posto": 45.2,
-      "smjer_posto": 78.6,
-      "vjetar_siroko": 72.2,
-      "smjer_siroko": 88.2,
-      "jaka_bura_posto": 50.3,
+      "vjetar_posto": 42.9,
+      "smjer_posto": 68.8,
+      "vjetar_siroko": 70.9,
+      "smjer_siroko": 87.6,
+      "jaka_bura_posto": 50.4,
       "slika": "",
       "slika_siroko": "dan2_siroko.png"
     },
@@ -38,9 +38,9 @@
       "datum": "02.12.2026.",
       "povoljno": true,
       "status_tekst": "ComsiComsa",
-      "vjetar_posto": 24.1,
-      "smjer_posto": 78.6,
-      "vjetar_siroko": 23.5,
+      "vjetar_posto": 27.4,
+      "smjer_posto": 81.2,
+      "vjetar_siroko": 25.8,
       "smjer_siroko": 88.7,
       "jaka_bura_posto": 0.0,
       "slika": "",
@@ -67,7 +67,7 @@
         18
       ],
       "sati_tekst": "6-18h",
-      "bura_posto": 87.0,
+      "bura_posto": 86.5,
       "smjer_posto": 100.0,
       "slika": "dan_punat_1.png"
     },
@@ -90,7 +90,7 @@
         18
       ],
       "sati_tekst": "6-18h",
-      "bura_posto": 76.6,
+      "bura_posto": 75.4,
       "smjer_posto": 100.0,
       "slika": "dan_punat_2.png"
     }
