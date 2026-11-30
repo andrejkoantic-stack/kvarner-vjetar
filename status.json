@@ -1,47 +1,47 @@
 {
-  "azurirano": "30.11.2026. 08:06",
-  "start_modela": "30.11.2026. 01:00",
+  "azurirano": "30.11.2026. 10:18",
+  "start_modela": "30.11.2026. 07:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
   "naslov": "Preluk ComsiComsa + Bura u Puntu",
-  "sazetak": "Preluk: Pon Jaka bura; Uto Jaka bura; Sri ComsiComsa / Punat: Pon Bura 8-18h; Uto Bura 6-18h",
+  "sazetak": "Preluk: Uto Jaka bura; Sri ComsiComsa; Čet Nula bodova / Punat: Pon Bura 10-18h; Uto Bura 6-18h",
   "dani": [
-    {
-      "dan": "ponedjeljak",
-      "datum": "30.11.2026.",
-      "povoljno": false,
-      "status_tekst": "Jaka bura",
-      "vjetar_posto": 47.2,
-      "smjer_posto": 83.3,
-      "vjetar_siroko": 74.2,
-      "smjer_siroko": 90.8,
-      "jaka_bura_posto": 61.9,
-      "slika": "",
-      "slika_siroko": "dan1_siroko.png"
-    },
     {
       "dan": "utorak",
       "datum": "01.12.2026.",
       "povoljno": false,
       "status_tekst": "Jaka bura",
-      "vjetar_posto": 42.9,
-      "smjer_posto": 68.8,
-      "vjetar_siroko": 70.9,
-      "smjer_siroko": 87.6,
-      "jaka_bura_posto": 50.4,
+      "vjetar_posto": 42.4,
+      "smjer_posto": 70.6,
+      "vjetar_siroko": 70.5,
+      "smjer_siroko": 87.9,
+      "jaka_bura_posto": 48.0,
       "slika": "",
-      "slika_siroko": "dan2_siroko.png"
+      "slika_siroko": "dan1_siroko.png"
     },
     {
       "dan": "srijeda",
       "datum": "02.12.2026.",
       "povoljno": true,
       "status_tekst": "ComsiComsa",
-      "vjetar_posto": 27.4,
+      "vjetar_posto": 26.9,
       "smjer_posto": 81.2,
-      "vjetar_siroko": 25.8,
-      "smjer_siroko": 88.7,
+      "vjetar_siroko": 24.8,
+      "smjer_siroko": 88.0,
+      "jaka_bura_posto": 0.0,
+      "slika": "",
+      "slika_siroko": "dan2_siroko.png"
+    },
+    {
+      "dan": "četvrtak",
+      "datum": "03.12.2026.",
+      "povoljno": false,
+      "status_tekst": "Nula bodova",
+      "vjetar_posto": 3.8,
+      "smjer_posto": 84.6,
+      "vjetar_siroko": 5.4,
+      "smjer_siroko": 87.3,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan3_siroko.png"
@@ -52,8 +52,6 @@
       "dan": "ponedjeljak",
       "datum": "30.11.2026.",
       "sati": [
-        8,
-        9,
         10,
         11,
         12,
@@ -64,8 +62,8 @@
         17,
         18
       ],
-      "sati_tekst": "8-18h",
-      "bura_posto": 86.5,
+      "sati_tekst": "10-18h",
+      "bura_posto": 86.3,
       "smjer_posto": 100.0,
       "slika": "dan_punat_1.png"
     },
@@ -88,7 +86,7 @@
         18
       ],
       "sati_tekst": "6-18h",
-      "bura_posto": 75.4,
+      "bura_posto": 73.5,
       "smjer_posto": 100.0,
       "slika": "dan_punat_2.png"
     }
