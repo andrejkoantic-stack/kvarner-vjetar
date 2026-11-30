@@ -1,11 +1,11 @@
 {
-  "azurirano": "30.11.2026. 10:18",
+  "azurirano": "30.11.2026. 11:59",
   "start_modela": "30.11.2026. 07:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
   "naslov": "Preluk ComsiComsa + Bura u Puntu",
-  "sazetak": "Preluk: Uto Jaka bura; Sri ComsiComsa; Čet Nula bodova / Punat: Pon Bura 10-18h; Uto Bura 6-18h",
+  "sazetak": "Preluk: Uto Jaka bura; Sri ComsiComsa; Čet Nula bodova / Punat: Pon Bura 11-18h; Uto Bura 6-18h",
   "dani": [
     {
       "dan": "utorak",
@@ -52,7 +52,6 @@
       "dan": "ponedjeljak",
       "datum": "30.11.2026.",
       "sati": [
-        10,
         11,
         12,
         13,
@@ -62,7 +61,7 @@
         17,
         18
       ],
-      "sati_tekst": "10-18h",
+      "sati_tekst": "11-18h",
       "bura_posto": 86.3,
       "smjer_posto": 100.0,
       "slika": "dan_punat_1.png"
