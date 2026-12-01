@@ -1,48 +1,48 @@
 {
-  "azurirano": "01.12.2026. 09:18",
-  "start_modela": "01.12.2026. 01:00",
+  "azurirano": "01.12.2026. 12:09",
+  "start_modela": "01.12.2026. 07:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
   "naslov": "Preluk ComsiComsa + Bura u Puntu",
-  "sazetak": "Preluk: Uto Jaka bura; Sri ComsiComsa; Čet Nula bodova / Punat: Uto Bura 9-18h; Sri Bura 6-10h",
+  "sazetak": "Preluk: Sri ComsiComsa; Čet Nula bodova; Pet Jaka bura / Punat: Uto Bura 12-18h; Sri Bura 6-9h; Čet Bura 17-18h; Pet Bura 6-7h",
   "dani": [
-    {
-      "dan": "utorak",
-      "datum": "01.12.2026.",
-      "povoljno": false,
-      "status_tekst": "Jaka bura",
-      "vjetar_posto": 40.2,
-      "smjer_posto": 75.0,
-      "vjetar_siroko": 69.0,
-      "smjer_siroko": 88.3,
-      "jaka_bura_posto": 50.6,
-      "slika": "",
-      "slika_siroko": "dan1_siroko.png"
-    },
     {
       "dan": "srijeda",
       "datum": "02.12.2026.",
       "povoljno": true,
       "status_tekst": "ComsiComsa",
-      "vjetar_posto": 29.2,
+      "vjetar_posto": 30.0,
       "smjer_posto": 82.4,
-      "vjetar_siroko": 27.1,
-      "smjer_siroko": 90.8,
+      "vjetar_siroko": 28.3,
+      "smjer_siroko": 91.7,
       "jaka_bura_posto": 0.0,
       "slika": "",
-      "slika_siroko": "dan2_siroko.png"
+      "slika_siroko": "dan1_siroko.png"
     },
     {
       "dan": "četvrtak",
       "datum": "03.12.2026.",
       "povoljno": false,
       "status_tekst": "Nula bodova",
-      "vjetar_posto": 5.0,
-      "smjer_posto": 81.8,
-      "vjetar_siroko": 5.7,
-      "smjer_siroko": 88.8,
+      "vjetar_posto": 4.9,
+      "smjer_posto": 84.6,
+      "vjetar_siroko": 7.1,
+      "smjer_siroko": 87.6,
       "jaka_bura_posto": 0.0,
+      "slika": "",
+      "slika_siroko": "dan2_siroko.png"
+    },
+    {
+      "dan": "petak",
+      "datum": "04.12.2026.",
+      "povoljno": false,
+      "status_tekst": "Jaka bura",
+      "vjetar_posto": 23.5,
+      "smjer_posto": 86.7,
+      "vjetar_siroko": 47.1,
+      "smjer_siroko": 86.6,
+      "jaka_bura_posto": 13.5,
       "slika": "",
       "slika_siroko": "dan3_siroko.png"
     }
@@ -52,9 +52,6 @@
       "dan": "utorak",
       "datum": "01.12.2026.",
       "sati": [
-        9,
-        10,
-        11,
         12,
         13,
         14,
@@ -63,8 +60,8 @@
         17,
         18
       ],
-      "sati_tekst": "9-18h",
-      "bura_posto": 72.8,
+      "sati_tekst": "12-18h",
+      "bura_posto": 71.3,
       "smjer_posto": 100.0,
       "slika": "dan_punat_1.png"
     },
@@ -75,13 +72,36 @@
         6,
         7,
         8,
-        9,
-        10
+        9
       ],
-      "sati_tekst": "6-10h",
-      "bura_posto": 10.8,
-      "smjer_posto": 90.0,
+      "sati_tekst": "6-9h",
+      "bura_posto": 11.6,
+      "smjer_posto": 91.7,
       "slika": "dan_punat_2.png"
+    },
+    {
+      "dan": "četvrtak",
+      "datum": "03.12.2026.",
+      "sati": [
+        17,
+        18
+      ],
+      "sati_tekst": "17-18h",
+      "bura_posto": 16.4,
+      "smjer_posto": 85.7,
+      "slika": "dan_punat_3.png"
+    },
+    {
+      "dan": "petak",
+      "datum": "04.12.2026.",
+      "sati": [
+        6,
+        7
+      ],
+      "sati_tekst": "6-7h",
+      "bura_posto": 55.9,
+      "smjer_posto": 77.8,
+      "slika": "dan_punat_4.png"
     }
   ]
 }
