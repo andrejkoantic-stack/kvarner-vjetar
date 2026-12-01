@@ -1,11 +1,11 @@
 {
-  "azurirano": "01.12.2026. 12:09",
+  "azurirano": "01.12.2026. 14:47",
   "start_modela": "01.12.2026. 07:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
   "naslov": "Preluk ComsiComsa + Bura u Puntu",
-  "sazetak": "Preluk: Sri ComsiComsa; Čet Nula bodova; Pet Jaka bura / Punat: Uto Bura 12-18h; Sri Bura 6-9h; Čet Bura 17-18h; Pet Bura 6-7h",
+  "sazetak": "Preluk: Sri ComsiComsa; Čet Nula bodova; Pet Jaka bura / Punat: Uto Bura 14-18h; Sri Bura 6-9h; Čet Bura 17-18h; Pet Bura 6-7h",
   "dani": [
     {
       "dan": "srijeda",
@@ -52,16 +52,14 @@
       "dan": "utorak",
       "datum": "01.12.2026.",
       "sati": [
-        12,
-        13,
         14,
         15,
         16,
         17,
         18
       ],
-      "sati_tekst": "12-18h",
-      "bura_posto": 71.3,
+      "sati_tekst": "14-18h",
+      "bura_posto": 68.9,
       "smjer_posto": 100.0,
       "slika": "dan_punat_1.png"
     },
