@@ -1,21 +1,21 @@
 {
-  "azurirano": "02.12.2026. 13:52",
-  "start_modela": "02.12.2026. 07:00",
+  "azurirano": "02.12.2026. 16:07",
+  "start_modela": "02.12.2026. 13:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
   "naslov": "Bura u Puntu (Krk)",
-  "sazetak": "Preluk: Čet Nula bodova; Pet Jaka bura; Sub Jaka bura / Punat: Sri Bura 13h; Pet Bura 6-18h; Sub Bura 6-7h",
+  "sazetak": "Preluk: Čet Nula bodova; Pet Jaka bura; Sub Jaka bura / Punat: Sri Bura 17h; Pet Bura 6-18h; Sub Bura 6-13h",
   "dani": [
     {
       "dan": "četvrtak",
       "datum": "03.12.2026.",
       "povoljno": false,
       "status_tekst": "Nula bodova",
-      "vjetar_posto": 6.0,
-      "smjer_posto": 76.9,
-      "vjetar_siroko": 5.8,
-      "smjer_siroko": 87.6,
+      "vjetar_posto": 5.7,
+      "smjer_posto": 75.0,
+      "vjetar_siroko": 6.2,
+      "smjer_siroko": 86.7,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan1_siroko.png"
@@ -25,11 +25,11 @@
       "datum": "04.12.2026.",
       "povoljno": false,
       "status_tekst": "Jaka bura",
-      "vjetar_posto": 28.7,
-      "smjer_posto": 81.2,
-      "vjetar_siroko": 41.0,
-      "smjer_siroko": 89.7,
-      "jaka_bura_posto": 15.0,
+      "vjetar_posto": 22.9,
+      "smjer_posto": 73.3,
+      "vjetar_siroko": 39.2,
+      "smjer_siroko": 88.9,
+      "jaka_bura_posto": 16.9,
       "slika": "",
       "slika_siroko": "dan2_siroko.png"
     },
@@ -38,11 +38,11 @@
       "datum": "05.12.2026.",
       "povoljno": false,
       "status_tekst": "Jaka bura",
-      "vjetar_posto": 34.5,
-      "smjer_posto": 84.6,
-      "vjetar_siroko": 51.7,
-      "smjer_siroko": 87.9,
-      "jaka_bura_posto": 23.5,
+      "vjetar_posto": 40.9,
+      "smjer_posto": 80.0,
+      "vjetar_siroko": 57.5,
+      "smjer_siroko": 86.2,
+      "jaka_bura_posto": 24.0,
       "slika": "",
       "slika_siroko": "dan3_siroko.png"
     }
@@ -52,11 +52,11 @@
       "dan": "srijeda",
       "datum": "02.12.2026.",
       "sati": [
-        13
+        17
       ],
-      "sati_tekst": "13h",
-      "bura_posto": 14.5,
-      "smjer_posto": 88.9,
+      "sati_tekst": "17h",
+      "bura_posto": 8.7,
+      "smjer_posto": 90.0,
       "slika": "dan_punat_1.png"
     },
     {
@@ -78,7 +78,7 @@
         18
       ],
       "sati_tekst": "6-18h",
-      "bura_posto": 57.0,
+      "bura_posto": 45.8,
       "smjer_posto": 100.0,
       "slika": "dan_punat_2.png"
     },
@@ -87,11 +87,17 @@
       "datum": "05.12.2026.",
       "sati": [
         6,
-        7
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ],
-      "sati_tekst": "6-7h",
-      "bura_posto": 42.8,
-      "smjer_posto": 80.0,
+      "sati_tekst": "6-13h",
+      "bura_posto": 67.6,
+      "smjer_posto": 87.5,
       "slika": "dan_punat_3.png"
     }
   ]
