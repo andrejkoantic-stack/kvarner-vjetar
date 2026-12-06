@@ -1,11 +1,11 @@
 {
-  "azurirano": "06.12.2026. 18:33",
+  "azurirano": "06.12.2026. 19:32",
   "start_modela": "06.12.2026. 13:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
   "naslov": "Bura u Puntu (Krk)",
-  "sazetak": "Preluk: Pon Jaka bura; Uto Nula bodova; Sri Nula bodova / Punat: Ned Bura 18h; Pon Bura 6-18h",
+  "sazetak": "Preluk: Pon Jaka bura; Uto Nula bodova; Sri Nula bodova / Punat: Pon Bura 6-18h",
   "dani": [
     {
       "dan": "ponedjeljak",
@@ -49,17 +49,6 @@
   ],
   "punat_dani": [
     {
-      "dan": "nedjelja",
-      "datum": "06.12.2026.",
-      "sati": [
-        18
-      ],
-      "sati_tekst": "18h",
-      "bura_posto": 35.8,
-      "smjer_posto": 66.7,
-      "slika": "dan_punat_1.png"
-    },
-    {
       "dan": "ponedjeljak",
       "datum": "07.12.2026.",
       "sati": [
@@ -80,7 +69,7 @@
       "sati_tekst": "6-18h",
       "bura_posto": 56.9,
       "smjer_posto": 90.0,
-      "slika": "dan_punat_2.png"
+      "slika": "dan_punat_1.png"
     }
   ]
 }
