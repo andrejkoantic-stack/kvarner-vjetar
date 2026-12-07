@@ -1,22 +1,22 @@
 {
-  "azurirano": "07.12.2026. 03:08",
-  "start_modela": "06.12.2026. 19:00",
+  "azurirano": "07.12.2026. 04:54",
+  "start_modela": "07.12.2026. 01:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
   "naslov": "Bura u Puntu (Krk)",
-  "sazetak": "Preluk: Pon Jaka bura; Uto Nula bodova; Sri Nula bodova / Punat: Pon Bura 6-18h",
+  "sazetak": "Preluk: Pon Jaka bura; Uto Nula bodova; Sri Nula bodova / Punat: Pon Bura 6-7h, 11-18h",
   "dani": [
     {
       "dan": "ponedjeljak",
       "datum": "07.12.2026.",
       "povoljno": false,
       "status_tekst": "Jaka bura",
-      "vjetar_posto": 24.0,
-      "smjer_posto": 77.8,
-      "vjetar_siroko": 48.6,
-      "smjer_siroko": 85.1,
-      "jaka_bura_posto": 14.5,
+      "vjetar_posto": 45.0,
+      "smjer_posto": 80.0,
+      "vjetar_siroko": 60.6,
+      "smjer_siroko": 79.1,
+      "jaka_bura_posto": 18.1,
       "slika": "",
       "slika_siroko": "dan1_siroko.png"
     },
@@ -25,10 +25,10 @@
       "datum": "08.12.2026.",
       "povoljno": false,
       "status_tekst": "Nula bodova",
-      "vjetar_posto": 2.9,
-      "smjer_posto": 80.0,
+      "vjetar_posto": 4.8,
+      "smjer_posto": 81.8,
       "vjetar_siroko": 1.4,
-      "smjer_siroko": 85.8,
+      "smjer_siroko": 89.3,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan2_siroko.png"
@@ -38,10 +38,10 @@
       "datum": "09.12.2026.",
       "povoljno": false,
       "status_tekst": "Nula bodova",
-      "vjetar_posto": 0.3,
-      "smjer_posto": 85.7,
-      "vjetar_siroko": 0.9,
-      "smjer_siroko": 75.5,
+      "vjetar_posto": 0.1,
+      "smjer_posto": 70.0,
+      "vjetar_siroko": 1.3,
+      "smjer_siroko": 69.6,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan3_siroko.png"
@@ -54,9 +54,6 @@
       "sati": [
         6,
         7,
-        8,
-        9,
-        10,
         11,
         12,
         13,
@@ -66,9 +63,9 @@
         17,
         18
       ],
-      "sati_tekst": "6-18h",
-      "bura_posto": 52.1,
-      "smjer_posto": 90.0,
+      "sati_tekst": "6-7h, 11-18h",
+      "bura_posto": 60.3,
+      "smjer_posto": 100.0,
       "slika": "dan_punat_1.png"
     }
   ]
