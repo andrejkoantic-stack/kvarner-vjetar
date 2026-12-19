@@ -1,21 +1,21 @@
 {
-  "azurirano": "19.12.2026. 15:17",
-  "start_modela": "19.12.2026. 07:00",
+  "azurirano": "19.12.2026. 16:20",
+  "start_modela": "19.12.2026. 13:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
-  "naslov": "Vjetar Kvarner: Nula bodova",
-  "sazetak": "Preluk: Ned Jaka bura; Pon Nula bodova; Uto Nula bodova / Punat: Nula bodova",
+  "naslov": "Bura u Puntu (Krk)",
+  "sazetak": "Preluk: Ned Jaka bura; Pon Nula bodova; Uto Nula bodova / Punat: Pon Bura 15h",
   "dani": [
     {
       "dan": "nedjelja",
       "datum": "20.12.2026.",
       "povoljno": false,
       "status_tekst": "Jaka bura",
-      "vjetar_posto": 80.8,
-      "smjer_posto": 11.8,
-      "vjetar_siroko": 89.4,
-      "smjer_siroko": 5.7,
+      "vjetar_posto": 85.6,
+      "smjer_posto": 11.1,
+      "vjetar_siroko": 90.9,
+      "smjer_siroko": 6.2,
       "jaka_bura_posto": 6.4,
       "slika": "",
       "slika_siroko": "dan1_siroko.png"
@@ -25,10 +25,10 @@
       "datum": "21.12.2026.",
       "povoljno": false,
       "status_tekst": "Nula bodova",
-      "vjetar_posto": 0.2,
-      "smjer_posto": 77.8,
-      "vjetar_siroko": 11.7,
-      "smjer_siroko": 46.2,
+      "vjetar_posto": 8.1,
+      "smjer_posto": 55.0,
+      "vjetar_siroko": 31.0,
+      "smjer_siroko": 21.6,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan2_siroko.png"
@@ -38,14 +38,26 @@
       "datum": "22.12.2026.",
       "povoljno": false,
       "status_tekst": "Nula bodova",
-      "vjetar_posto": 0.4,
-      "smjer_posto": 75.0,
-      "vjetar_siroko": 7.2,
-      "smjer_siroko": 61.2,
+      "vjetar_posto": 12.2,
+      "smjer_posto": 81.2,
+      "vjetar_siroko": 11.1,
+      "smjer_siroko": 53.4,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan3_siroko.png"
     }
   ],
-  "punat_dani": []
+  "punat_dani": [
+    {
+      "dan": "ponedjeljak",
+      "datum": "21.12.2026.",
+      "sati": [
+        15
+      ],
+      "sati_tekst": "15h",
+      "bura_posto": 19.1,
+      "smjer_posto": 88.9,
+      "slika": "dan_punat_1.png"
+    }
+  ]
 }
