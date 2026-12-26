@@ -1,11 +1,11 @@
 {
-  "azurirano": "26.12.2026. 16:58",
+  "azurirano": "26.12.2026. 20:55",
   "start_modela": "26.12.2026. 13:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
   "naslov": "Preluk ComsiComsa + Bura u Puntu",
-  "sazetak": "Preluk: Ned Nula bodova; Pon ComsiComsa; Uto Nula bodova / Punat: Sub Bura 16h; Ned Bura 17h",
+  "sazetak": "Preluk: Ned Nula bodova; Pon ComsiComsa; Uto Nula bodova / Punat: Ned Bura 17h",
   "dani": [
     {
       "dan": "nedjelja",
@@ -49,17 +49,6 @@
   ],
   "punat_dani": [
     {
-      "dan": "subota",
-      "datum": "26.12.2026.",
-      "sati": [
-        16
-      ],
-      "sati_tekst": "16h",
-      "bura_posto": 20.3,
-      "smjer_posto": 88.9,
-      "slika": "dan_punat_1.png"
-    },
-    {
       "dan": "nedjelja",
       "datum": "27.12.2026.",
       "sati": [
@@ -68,7 +57,7 @@
       "sati_tekst": "17h",
       "bura_posto": 45.0,
       "smjer_posto": 88.9,
-      "slika": "dan_punat_2.png"
+      "slika": "dan_punat_1.png"
     }
   ]
 }
