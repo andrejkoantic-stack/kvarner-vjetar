@@ -1,21 +1,21 @@
 {
-  "azurirano": "27.12.2026. 18:11",
-  "start_modela": "27.12.2026. 13:00",
+  "azurirano": "27.12.2026. 22:41",
+  "start_modela": "27.12.2026. 19:00",
   "korak_sati": 1,
   "pronadjeno_slika": 72,
   "primjer_url": "https://prognoza.hr/aladinHR/web_uv10_SENJ_01.png",
-  "naslov": "Bura u Puntu (Krk)",
-  "sazetak": "Preluk: Pon Nula bodova; Uto Nula bodova; Sri Nula bodova / Punat: Pon Bura 7h",
+  "naslov": "Vjetar Kvarner: Nula bodova",
+  "sazetak": "Preluk: Pon Nula bodova; Uto Nula bodova; Sri Nula bodova / Punat: Nula bodova",
   "dani": [
     {
       "dan": "ponedjeljak",
       "datum": "28.12.2026.",
       "povoljno": false,
       "status_tekst": "Nula bodova",
-      "vjetar_posto": 1.4,
-      "smjer_posto": 84.6,
-      "vjetar_siroko": 16.6,
-      "smjer_siroko": 89.3,
+      "vjetar_posto": 0.1,
+      "smjer_posto": 86.7,
+      "vjetar_siroko": 18.1,
+      "smjer_siroko": 89.9,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan1_siroko.png"
@@ -26,9 +26,9 @@
       "povoljno": false,
       "status_tekst": "Nula bodova",
       "vjetar_posto": 0.0,
-      "smjer_posto": 80.0,
-      "vjetar_siroko": 0.3,
-      "smjer_siroko": 79.5,
+      "smjer_posto": 86.7,
+      "vjetar_siroko": 0.0,
+      "smjer_siroko": 84.1,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan2_siroko.png"
@@ -38,26 +38,14 @@
       "datum": "30.12.2026.",
       "povoljno": false,
       "status_tekst": "Nula bodova",
-      "vjetar_posto": 11.0,
-      "smjer_posto": 64.3,
-      "vjetar_siroko": 15.3,
-      "smjer_siroko": 37.3,
+      "vjetar_posto": 7.9,
+      "smjer_posto": 70.0,
+      "vjetar_siroko": 13.5,
+      "smjer_siroko": 42.7,
       "jaka_bura_posto": 0.0,
       "slika": "",
       "slika_siroko": "dan3_siroko.png"
     }
   ],
-  "punat_dani": [
-    {
-      "dan": "ponedjeljak",
-      "datum": "28.12.2026.",
-      "sati": [
-        7
-      ],
-      "sati_tekst": "7h",
-      "bura_posto": 10.2,
-      "smjer_posto": 80.0,
-      "slika": "dan_punat_1.png"
-    }
-  ]
+  "punat_dani": []
 }
